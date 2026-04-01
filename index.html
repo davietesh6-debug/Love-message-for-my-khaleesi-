@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message for My Khaleesi</title>
+    <script>
+        function showResponse(answer) {
+            const responseElement = document.getElementById('response');
+            if (answer === 'yes') {
+                responseElement.textContent = 'I miss him too! Let's plan a surprise for him.';
+            } else if (answer === 'no') {
+                responseElement.textContent = 'That's great! A little time apart can be good.';
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Do you miss your husband?</h1>
+    <button onclick="showResponse('yes')">Yes</button>
+    <button onclick="showResponse('no')">No</button>
+    <p id="response"></p>
+</body>
+</html>
